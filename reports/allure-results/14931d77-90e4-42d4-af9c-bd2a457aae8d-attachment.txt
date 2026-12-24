@@ -1,0 +1,15 @@
+2026-12-22 21:53:16 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-22 21:53:20 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 21:53:21 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 21:53:21 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 21:53:36 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Login' })
+    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>
+  - attempting click action
+    - waiting for element to be visible, enabled and stable
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginExcelDataDriver.spec.js:14:5

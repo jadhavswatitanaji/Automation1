@@ -1,0 +1,1 @@
+[{"values":["qa"],"name":"Environment"},{"values":["https://www.saucedemo.com//"],"name":"Base.URL"},{"values":["chromium"],"name":"Browser"},{"values":["v24.22.1"],"name":"Node.Version"},{"values":["Windows_NT 10.0.26300"],"name":"OS"},{"values":["false"],"name":"CI"},{"values":["2026-12-22T16:22:48.553Z"],"name":"Executed.At"}]

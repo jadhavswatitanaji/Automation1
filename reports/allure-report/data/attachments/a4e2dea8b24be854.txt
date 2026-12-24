@@ -1,0 +1,7 @@
+2026-12-22 22:00:25 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-22 22:00:27 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-22 22:00:27 ℹ [INFO] Filled field: locator('#password')
+2026-12-22 22:00:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-22 22:00:28 ℹ [INFO] Submitted login form
+2026-12-22 22:00:28 ℹ [INFO] Submitted invalid credentials
+2026-12-22 22:00:30 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service

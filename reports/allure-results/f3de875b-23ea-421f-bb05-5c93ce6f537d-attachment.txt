@@ -1,0 +1,8 @@
+2026-12-22 21:56:19 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username') to be visible
+
+    at LoginPage.fill (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:178:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:51:20
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5

@@ -1,0 +1,163 @@
+2026-12-16 08:18:59 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:177:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/LoginFunc.spec.js:44:5
+2026-12-16 08:19:10 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:177:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/LoginFunc.spec.js:27:5
+2026-12-16 08:19:11 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:177:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/LoginFunc.spec.js:35:5
+2026-12-17 01:11:16 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:178:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:17
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at Object.loggedInPage (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/fixtures/baseFixture.js:64:9)
+2026-12-17 01:23:00 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:17
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/inventory/inventoryScenarios.spec.js:10:3
+2026-12-17 01:23:00 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:17
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/inventory/inventoryScenarios.spec.js:162:3
+2026-12-18 00:33:21 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:17
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/InventoryPageTest/inventorySecanrio.spec.js:64:5
+2026-12-18 00:36:35 ✖ [ERROR] Login form submission failed: locator.waitFor: Target page, context or browser has been closed
+    at LoginPage.click (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:56:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:54:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/InventoryPageTest/inventorySecanrio.spec.js:64:5
+2026-12-18 01:10:15 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:17
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/CartPageTest/cartScenarios.spec.js:15:3
+2026-12-18 01:15:14 ✖ [ERROR] Login form submission failed: locator.waitFor: Target page, context or browser has been closed
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:178:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:52:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/InventoryPageTest/inventorySecanrio.spec.js:10:5
+2026-12-18 01:15:14 ✖ [ERROR] Login form submission failed: locator.waitFor: Target page, context or browser has been closed
+    at LoginPage.click (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:56:23)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:54:28
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:13)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/InventoryPageTest/inventorySecanrio.spec.js:10:5
+2026-12-18 14:27:05 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:19)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:9
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:50:7)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/CartPageTest/cartScenarios.spec.js:15:3
+2026-12-20 23:43:51 ✖ [ERROR] Login form submission failed: locator.fill: value: expected string, got undefined
+    at LoginPage.fill (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/BasePage.js:179:19)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:51:9
+    at LoginPage.login (/Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/pages/LoginPage.js:50:7)
+    at /Users/ranjeetkendre/Desktop/05_Sep_Playwright_Framework/tests/CheckoutCompletePageTest/checkoutCompleteScenarios.spec.js:19:3
+2026-12-22 21:53:36 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
+2026-12-22 21:53:36 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginExcelDataDriver.spec.js:14:5
+2026-12-22 21:53:36 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
+2026-12-22 21:53:36 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
+2026-12-22 21:53:36 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
+2026-12-22 21:56:19 ✖ [ERROR] Login form submission failed: locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:178:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:51:20
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
+2026-12-22 21:56:22 ✖ [ERROR] Login form submission failed: locator.fill: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('Username')[22m
+[2m    - locator resolved to <input value="" type="text" id="user-name" name="user-name" autocorrect="off" data-test="username" aria-label="Username" autocapitalize="none" placeholder="Username" class="input_error form_input"/>[22m
+[2m    - fill("standard_user")[22m
+[2m  - attempting fill action[22m
+
+    at LoginPage.fill (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:179:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:51:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
+2026-12-22 21:56:35 ✖ [ERROR] Login form submission failed: locator.click: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Login' })[22m
+[2m    - locator resolved to <input type="submit" value="Login" id="login-button" name="login-button" data-test="login-button" class="submit-button btn_action"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+[2m    - done scrolling[22m
+[2m    - performing click action[22m
+
+    at LoginPage.click (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:57:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:53:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5

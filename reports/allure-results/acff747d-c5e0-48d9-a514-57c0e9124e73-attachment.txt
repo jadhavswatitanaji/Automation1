@@ -1,0 +1,11 @@
+2026-12-22 21:56:22 ✖ [ERROR] Login form submission failed: locator.fill: Timeout 15000ms exceeded.
+Call log:
+  - waiting for getByPlaceholder('Username')
+    - locator resolved to <input value="" type="text" id="user-name" name="user-name" autocorrect="off" data-test="username" aria-label="Username" autocapitalize="none" placeholder="Username" class="input_error form_input"/>
+    - fill("standard_user")
+  - attempting fill action
+
+    at LoginPage.fill (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\BasePage.js:179:19)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:51:9
+    at LoginPage.login (C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\Swati.Jadhav\OneDrive - Sagitec Solutions, LLC\Desktop\Automation\05_Sep_Playwright_Framework\tests\LoginPageTest\loginDataDriver.spec.js:8:5
