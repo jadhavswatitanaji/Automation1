@@ -35,6 +35,7 @@ test('Login Functionality with POM 1', async ({ page }) => {
     await loginPage.login('standard_user', 'secret_sauce');
     await expect(page.locator('.title')).toHaveText(TITLES.PRODUCTS);
     logger.info(`Opened login page: ${loginPage.page.url()}`);
+    console.log("Opend the Login Page");
 
 });
 
